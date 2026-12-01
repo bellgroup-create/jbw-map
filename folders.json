@@ -1,7 +1,7 @@
 {
   "vault_name": "Jim Bell's World",
   "vault_path": "~/Library/CloudStorage/GoogleDrive-jimmybellgroup@gmail.com/My Drive/JimBellsWorld/",
-  "synced_at": "2026-12-01T03:40:54Z",
+  "synced_at": "2026-12-01T03:45:56Z",
   "folders": [
     {
       "name": "00 Inbox",
@@ -133,7 +133,13 @@
     },
     {
       "name": "inbox",
-      "count": 0
+      "count": 6,
+      "children": [
+        {
+          "name": "coinpicks",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Revit Design Agent",
