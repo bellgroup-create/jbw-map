@@ -1,7 +1,7 @@
 {
   "vault_name": "Jim Bell's World",
   "vault_path": "~/Library/CloudStorage/GoogleDrive-jimmybellgroup@gmail.com/My Drive/JimBellsWorld/",
-  "synced_at": "2026-11-28T17:18:29Z",
+  "synced_at": "2026-12-01T03:40:54Z",
   "folders": [
     {
       "name": "00 Inbox",
@@ -132,6 +132,10 @@
       "agent_zone": true
     },
     {
+      "name": "inbox",
+      "count": 0
+    },
+    {
       "name": "Revit Design Agent",
       "count": 9,
       "children": [
@@ -180,6 +184,22 @@
         {
           "name": "Scripts",
           "count": 0
+        }
+      ]
+    },
+    {
+      "name": "wiki",
+      "count": 4,
+      "children": [
+        {
+          "name": "meta",
+          "count": 0,
+          "children": [
+            {
+              "name": "ledgers",
+              "count": 0
+            }
+          ]
         }
       ]
     }
