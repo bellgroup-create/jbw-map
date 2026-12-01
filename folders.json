@@ -1,7 +1,7 @@
 {
   "vault_name": "Jim Bell's World",
   "vault_path": "~/Library/CloudStorage/GoogleDrive-jimmybellgroup@gmail.com/My Drive/JimBellsWorld/",
-  "synced_at": "2026-12-01T03:50:58Z",
+  "synced_at": "2026-12-01T04:01:01Z",
   "folders": [
     {
       "name": "00 Inbox",
@@ -133,11 +133,11 @@
     },
     {
       "name": "inbox",
-      "count": 6,
+      "count": 8,
       "children": [
         {
           "name": "coinpicks",
-          "count": 6
+          "count": 8
         }
       ]
     },
