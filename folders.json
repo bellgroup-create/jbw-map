@@ -1,7 +1,7 @@
 {
   "vault_name": "Jim Bell's World",
   "vault_path": "~/Library/CloudStorage/GoogleDrive-jimmybellgroup@gmail.com/My Drive/JimBellsWorld/",
-  "synced_at": "2026-12-02T01:34:22Z",
+  "synced_at": "2026-12-04T00:39:48Z",
   "folders": [
     {
       "name": "00 Inbox",
@@ -133,7 +133,7 @@
     },
     {
       "name": "inbox",
-      "count": 13,
+      "count": 14,
       "children": [
         {
           "name": "birthday-card-app",
@@ -145,7 +145,7 @@
         },
         {
           "name": "youtube",
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -203,11 +203,11 @@
     },
     {
       "name": "wiki",
-      "count": 24,
+      "count": 26,
       "children": [
         {
           "name": "concepts",
-          "count": 8
+          "count": 9
         },
         {
           "name": "entities",
@@ -229,7 +229,7 @@
         },
         {
           "name": "sources",
-          "count": 4
+          "count": 5
         }
       ]
     }
