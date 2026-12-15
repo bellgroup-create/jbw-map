@@ -1,7 +1,7 @@
 {
   "vault_name": "Jim Bell's World",
   "vault_path": "~/Library/CloudStorage/GoogleDrive-jimmybellgroup@gmail.com/My Drive/JimBellsWorld/",
-  "synced_at": "2026-12-15T15:46:16Z",
+  "synced_at": "2026-12-15T20:01:51Z",
   "folders": [
     {
       "name": "00 Inbox",
@@ -46,12 +46,12 @@
     },
     {
       "name": "03 Life",
-      "count": 5,
+      "count": 6,
       "desc": "family \u00b7 health \u00b7 faith \u00b7 fishing",
       "children": [
         {
           "name": "Claude",
-          "count": 5,
+          "count": 6,
           "children": [
             {
               "name": "01 Daily Briefs",
@@ -75,7 +75,7 @@
             },
             {
               "name": "06 Decisions and Log",
-              "count": 2
+              "count": 3
             }
           ]
         }
