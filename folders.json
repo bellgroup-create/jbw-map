@@ -1,7 +1,7 @@
 {
   "vault_name": "Jim Bell's World",
   "vault_path": "~/Library/CloudStorage/GoogleDrive-jimmybellgroup@gmail.com/My Drive/JimBellsWorld/",
-  "synced_at": "2026-12-20T03:23:38Z",
+  "synced_at": "2026-12-20T16:58:33Z",
   "folders": [
     {
       "name": "00 Inbox",
@@ -182,6 +182,20 @@
       ]
     },
     {
+      "name": "Research",
+      "count": 7,
+      "children": [
+        {
+          "name": "Quail Research",
+          "count": 3
+        },
+        {
+          "name": "Stock Research",
+          "count": 4
+        }
+      ]
+    },
+    {
       "name": "Revit Design Agent",
       "count": 9,
       "children": [
@@ -232,10 +246,6 @@
           "count": 0
         }
       ]
-    },
-    {
-      "name": "Stock Research",
-      "count": 4
     },
     {
       "name": "wiki",
