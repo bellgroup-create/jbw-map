@@ -1,7 +1,7 @@
 {
   "vault_name": "Jim Bell's World",
   "vault_path": "~/Library/CloudStorage/GoogleDrive-jimmybellgroup@gmail.com/My Drive/JimBellsWorld/",
-  "synced_at": "2026-12-20T23:46:53Z",
+  "synced_at": "2026-12-23T16:30:28Z",
   "folders": [
     {
       "name": "00 Inbox",
@@ -183,11 +183,17 @@
     },
     {
       "name": "Research",
-      "count": 7,
+      "count": 14,
       "children": [
         {
           "name": "Quail Research",
-          "count": 3
+          "count": 10,
+          "children": [
+            {
+              "name": "Funding Programs",
+              "count": 6
+            }
+          ]
         },
         {
           "name": "Stock Research",
